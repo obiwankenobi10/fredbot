@@ -1,0 +1,14 @@
+[project]
+name = "fred"
+version = "0.1.0"
+description = "A personal AI agent that lives on your Windows PC, talks to you on Telegram and asks your permission with a tap before it changes anything."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "The Fred authors" }]
+# Fred runs from its folder (setup.cmd), not as an installed package; see requirements.txt.
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"

@@ -1,0 +1,8 @@
+This project is PUBLIC-TARGET: it is built so that it can be published.
+Publishing itself is the owner's decision.
+
+Rules for every commit:
+- No secrets: keys go in .env (ignored) or the environment; .env.example lists the names.
+- No absolute home-folder paths: use paths relative to the project root, environment variables or a config file.
+- No private notes in tracked files: they go in .private/ (ignored).
+- Third-party code, data or a licence with duties: add a row to THIRD_PARTY.md first.

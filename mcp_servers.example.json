@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to mcp_servers.json (git ignores it) to give Fred MCP servers. Fred attaches only the few a waking needs. Write-capable tools still need your tap. Names Fred knows by role: searxng (web search), book-reader-mcp (long documents, reading sessions).",
+  "mcpServers": {
+    "searxng": {
+      "command": "npx",
+      "args": ["-y", "mcp-searxng"],
+      "env": {"SEARXNG_URL": "http://127.0.0.1:8080"}
+    }
+  }
+}

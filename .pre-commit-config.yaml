@@ -1,0 +1,17 @@
+# Runs before every commit. Install once per clone: pre-commit install
+repos:
+  - repo: local
+    hooks:
+      - id: betterleaks
+        name: Secret scan (Betterleaks)
+        # Needs betterleaks on PATH (Windows: winget install Betterleaks.Betterleaks).
+        entry: betterleaks git --pre-commit --staged --redact --no-banner
+        language: system
+        pass_filenames: false
+      - id: no-home-paths
+        name: No absolute home-folder paths
+        language: pygrep
+        # Matches C:\Users\name, C:/Users/name, C:\\Users\\name, /c/Users/name, /home/name/, /Users/name/
+        # URL paths such as api.github.com/users/x are not matched.
+        entry: '(?i:\b[a-z]:[\\/]+users[\\/]+[\w.-]+)|(?i:(?<![\w.])/[a-z]/users/[\w.-]+)|(?<![\w.])/home/[\w.-]+/|(?<![\w.])/Users/[\w.-]+/'
+        exclude: '(^|/)\.pre-commit-config\.yaml$'

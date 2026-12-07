@@ -1,0 +1,9 @@
+# Fred's runtime dependencies (Windows, Python 3.13). Install: pip install -r requirements.txt
+claude-agent-sdk==0.2.148
+python-telegram-bot[rate-limiter]==22.8
+httpx==0.28.1
+psutil==7.2.2
+keyring==25.7.0
+# Optional senses, off until switched on in config.json: mail digests and X.
+imap-tools==1.15.0
+tweepy==4.17.0

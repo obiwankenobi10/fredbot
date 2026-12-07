@@ -1,0 +1,6 @@
+# Optional extras, not installed by setup.cmd. Read THIRD_PARTY.md before installing.
+# read_table tool (.parquet / .feather / .xlsx files):
+pyarrow
+openpyxl
+# Paper first-page images for X posts (agent/actions/paper_image.py). PyMuPDF is AGPL-3.0.
+pymupdf

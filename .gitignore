@@ -1,0 +1,58 @@
+# Private layer (never published)
+.private/
+.claude/
+CLAUDE.local.md
+.env
+.env.*
+!.env.example
+.copier-answers.yml
+
+# proof-gate: keep the opt-in config, never the local evidence
+.proof/*
+!.proof/config.json
+
+# Fred's life: runtime state, logs and what he writes. Backed up separately, never in git.
+state/
+logs/
+workspace/
+finds/
+reports/
+agent/selfmod/skills/drafts/
+# Local settings (chat ids, machine paths, your MCP servers)
+/config.json
+/mcp_servers.json
+/repaired_servers.json
+# Tracked on purpose (a global *.json ignore must not hide them)
+!mcp_servers.example.json
+!tests/fixtures/*.json
+
+# Data, outputs, caches
+data/
+outputs/
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+launcher/build/
+launcher/dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

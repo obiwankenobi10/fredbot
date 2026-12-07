@@ -1,0 +1,145 @@
+{
+  "_comment": "Test fixture: server names only, the commands do nothing. tests/conftest.py points FRED_MCP_CONFIG here.",
+  "mcpServers": {
+    "book-reader-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "ccxt-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "chroma-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "duckdb-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "exa-search": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "fetch": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "fetch-extended": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "github": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "jupyter-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "paper-search-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "scicomp-math": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "scicomp-molecular": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "scicomp-neural": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "scicomp-quantum": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "scientific-papers": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "searxng": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "sequential-thinking": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "sqlite-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "sympy-mcp": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    },
+    "z3-prover": {
+      "command": "python",
+      "args": [
+        "-c",
+        "pass"
+      ]
+    }
+  }
+}
